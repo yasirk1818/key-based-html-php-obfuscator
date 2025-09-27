@@ -1,0 +1,5 @@
+{
+  "name": "Key-Based Code Protector (HTML & PHP)",
+  "description": "A tool to protect HTML and PHP code with a secret key. It obfuscates the code to make it unreadable, and can only be de-obfuscated with the correct key.",
+  "requestFramePermissions": []
+}
